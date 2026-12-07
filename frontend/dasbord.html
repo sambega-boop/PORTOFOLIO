@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Peminjaman Barang</title>
+    <link href="output.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+    <!-- Navbar Navigasi -->
+    <nav class="bg-blue-600 text-white shadow-md">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap justify-between items-center gap-4">
+            <div class="flex items-center flex-wrap gap-3">
+                <span class="text-xl font-bold">Peminjaman Barang</span>
+                <div class="flex flex-wrap gap-2 text-sm font-medium">
+                    <a href="dasbord.html" class="bg-blue-800 px-3 py-1.5 rounded-lg">Dashboard</a>
+                    <a href="index.html" class="hover:bg-blue-700 px-3 py-1.5 rounded-lg transition">Beranda</a>
+                    <a href="alat.html" class="hover:bg-blue-700 px-3 py-1.5 rounded-lg transition">Alat</a>
+                    <a href="kategori.html" class="hover:bg-blue-700 px-3 py-1.5 rounded-lg transition">Kategori</a>
+                    <a href="peminjaman.html" class="hover:bg-blue-700 px-3 py-1.5 rounded-lg transition">Peminjaman</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Konten Dashboard -->
+    <main class="max-w-6xl mx-auto px-4 py-8">
+        <h1 class="text-2xl font-bold text-gray-800 mb-2">Selamat Datang</h1>
+        <p class="text-gray-500 text-sm mb-8">Ringkasan data alat, kategori, dan peminjaman barang elektronik Anda saat ini.</p>
+
+        <div id="alertDashboard" class="hidden mb-6 p-4 rounded-lg text-white font-semibold shadow"></div>
+
+        <!-- Kartu Statistik -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-blue-600">
+                <p class="text-sm text-gray-500 font-medium">Total Kategori</p>
+                <p id="statKategori" class="text-3xl font-bold text-gray-800 mt-2">0</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-emerald-500">
+                <p class="text-sm text-gray-500 font-medium">Total Jenis Alat</p>
+                <p id="statProduk" class="text-3xl font-bold text-gray-800 mt-2">0</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-amber-500">
+                <p class="text-sm text-gray-500 font-medium">Total Seluruh Stok Alat</p>
+                <p id="statStok" class="text-3xl font-bold text-gray-800 mt-2">0</p>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-purple-600">
+                <p class="text-sm text-gray-500 font-medium">Sedang Dipinjam</p>
+                <p id="statDipinjam" class="text-3xl font-bold text-gray-800 mt-2">0</p>
+            </div>
+        </div>
+
+        <!-- Pintasan Cepat -->
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+            <h2 class="text-lg font-bold text-gray-700 mb-4">Akses Cepat</h2>
+            <div class="flex flex-wrap gap-4">
+                <a href="kategori.html" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-lg text-sm font-medium transition">
+                    + Tambah / Atur Kategori
+                </a>
+                <a href="alat.html" class="bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-2.5 rounded-lg text-sm font-medium transition">
+                    + Tambah / Atur Alat
+                </a>
+                <a href="peminjaman.html" class="bg-purple-700 hover:bg-purple-800 text-white px-5 py-2.5 rounded-lg text-sm font-medium transition">
+                    + Kelola Peminjaman
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/dasbord.js"></script>
+</body>
+</html>

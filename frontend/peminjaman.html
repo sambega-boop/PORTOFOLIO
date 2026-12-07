@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Peminjaman - Sistem Toko</title>
+    <link href="output.css" rel="stylesheet">
+
+    <style>
+        main { text-align: center; }
+        main table { width: 100%; table-layout: auto; }
+        main th, main td { display: table-cell; text-align: center; vertical-align: middle; }
+        main .flex.justify-between.items-center { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+        main .flex.justify-between.items-center button { justify-self: start; width: fit-content; }
+        main .flex.justify-between.items-center h2 { grid-column: 2; }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <header class="bg-gray-100">
+        <section class="w-full bg-pink-600 text-white text-center py-5">
+            <h1 class="text-4xl font-bold">Peminjaman Barang</h1>
+            <p class="text-sm mt-1 text-pink-200">
+                Tempat meminjam berbagai barang elektronik
+            </p>
+        </section>
+        <nav class="bg-purple-800">
+            <ul class="flex justify-center gap-10 text-white font-semibold py-3">
+                <li><a href="index.html" class="hover:text-yellow-300">Beranda</a></li>
+                <li><a href="alat.html" class="hover:text-yellow-300">Alat</a></li>
+                <li><a href="kategori.html" class="hover:text-yellow-300">Kategori</a></li>
+                <li><a href="peminjaman.html" class="hover:text-yellow-300">Peminjaman</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-8">
+        <div id="alertBox" class="hidden mb-6 p-4 rounded-lg text-white font-medium shadow"></div>
+
+        <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-200">
+            <div class="flex justify-between items-center mb-4 border-b pb-2">
+                <button type="button" id="bukaTambahBtn"
+                    class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-3 py-1.5 rounded-lg text-xs shadow cursor-pointer">
+                    + Tambah peminjaman
+                </button>
+                <h2 class="text-lg font-bold text-gray-700">Daftar Peminjaman</h2>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-gray-50 border-b text-xs uppercase text-gray-500">
+                            <th class="mb-4 inline-flex w-fit rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-blue-700 text-center">ID</th>
+                            <th class="mb-4 inline-flex w-fit rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-blue-700 text-center">Nama Peminjam</th>
+                            <th class="mb-4 inline-flex w-fit rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-blue-700 text-center">Kelas</th>
+                            <th class="mb-4 inline-flex w-fit rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-blue-700 text-center">Alat</th>
+                            <th class="mb-4 inline-flex w-fit rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-blue-700 text-center">Tanggal Pinjam</th>
+                            <th class="mb-4 inline-flex w-fit rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-blue-700 text-center">Tanggal Kembali</th>
+                            <th class="mb-4 inline-flex w-fit rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-blue-700 text-center">Jumlah</th>
+                            <th class="mb-4 inline-flex w-fit rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-blue-700 text-center">Status</th>
+                            <th class="mb-4 inline-flex w-fit rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-blue-700 text-center">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabelpeminjaman" class="divide-y divide-gray-200 text-sm"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/peminjaman.js"></script>
+</body>
+
+</html>
